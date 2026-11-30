@@ -63,6 +63,26 @@ const hackathons = [
       'Global online challenge run by OpenAI and Devpost',
     ],
   },
+  {
+    id: 'hackutd-2026',
+    title: 'HackUTD 2026',
+    organization: 'HackUTD',
+    period: 'November 2026',
+    category: 'Hackathon',
+    description: 'Built RESTore (submitted as Facade), an NVIDIA Nemotron agent system that modernizes legacy software, at HackUTD 2026: ZeroDay.',
+    longDescription:
+      'HackUTD 2026: ZeroDay was a security-themed hackathon at UT Dallas. My teammates [Tyler Belken](https://github.com/Tbelkk), Lee Ballard III, Luke Washam, and I built RESTore (submitted under the name Facade), a team of NVIDIA Nemotron AI agents that modernizes legacy software without rewriting it. The agents explore an existing system, layer a modern API and interface on top of it, close security gaps, and validate every change against the original system’s behavior so nothing breaks — upscaling old software the way DLSS upscales old graphics. Spacetime kept the agents synchronized with each other and streamed their progress to a live dashboard.',
+    challenges: 'Four of us had to get productive with NVIDIA’s Nemotron agent framework and Spacetime — both new to the team — fast enough to have agents reliably modernizing a real legacy codebase by demo time, without the agents’ own changes breaking the system they were supposed to be improving.',
+    learned: 'I learned that the hard part of agentic code modernization isn’t getting an agent to write new code — it’s proving, automatically, that the new code still behaves like the old code. Validating every agent change against the original system ended up mattering as much as the modernization itself.',
+    image: '/Images/hackutd_2026.webp',
+    tags: ['Python', 'Spacetime', 'NVIDIA Nemotron', 'AI Agents'],
+    link: 'https://devpost.com/software/facade-gdqvc2',
+    highlights: [
+      'Built RESTore, an NVIDIA Nemotron agent system that modernizes legacy software without rewriting it',
+      'Layered a modern API and interface onto an existing codebase while validating every change against the original behavior',
+      'Used Spacetime to synchronize multiple agents and stream live progress to a dashboard',
+    ],
+  },
 
 ]
 
